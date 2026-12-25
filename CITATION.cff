@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "To cite this text, please cite the book."
+title: "The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry. A Manifesto for Data-Driven Models for the Utenzi, Wimbo, and Shairi Meters"
+authors:
+  - family-names: Roy
+    given-names: Mathieu
+    orcid: "https://orcid.org/0000-0001-7684-4355"
+    affiliation: "DL2A Buluu Publishing"
+doi: "10.5281/zenodo.21720211"
+repository-code: "https://github.com/Mawazoni/procrustean-bed-swahili-poetry-accentual-metrics-chapter-by-chapter"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry. A Manifesto for Data-Driven Models for the Utenzi, Wimbo, and Shairi Meters"
+  authors:
+    - family-names: Roy
+      given-names: Mathieu
+      orcid: "https://orcid.org/0000-0001-7684-4355"
+  publisher:
+    name: "DL2A Buluu Publishing"
+  year: 2026
+  isbn: "978-1-291-70670-3"
+  doi: "10.5281/zenodo.21720211"
